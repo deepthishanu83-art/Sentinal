@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+docker
+google-genai
+httpx
+aiosqlite
+numpy
+python-dotenv
+adaption

@@ -1,0 +1,37 @@
+{
+  "services": {
+    "web-api": {
+      "compose_service": "web-api",
+      "port": 8001,
+      "depends_on": ["orders-api", "redis"],
+      "upstream": [],
+      "downstream": ["orders-api", "redis"]
+    },
+    "orders-api": {
+      "compose_service": "orders-api",
+      "port": 8002,
+      "depends_on": ["postgres"],
+      "upstream": ["web-api"],
+      "downstream": ["postgres"]
+    },
+    "postgres": {
+      "compose_service": "postgres",
+      "port": 5432,
+      "depends_on": [],
+      "upstream": ["orders-api"],
+      "downstream": []
+    },
+    "redis": {
+      "compose_service": "redis",
+      "port": 6379,
+      "depends_on": [],
+      "upstream": ["web-api"],
+      "downstream": []
+    }
+  },
+  "edges": [
+    { "from": "web-api", "to": "orders-api", "type": "http" },
+    { "from": "web-api", "to": "redis", "type": "tcp" },
+    { "from": "orders-api", "to": "postgres", "type": "tcp" }
+  ]
+}

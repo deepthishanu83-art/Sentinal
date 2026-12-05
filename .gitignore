@@ -1,0 +1,22 @@
+# Secrets & local environment
+.env
+*.env.local
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Vite dashboard
+dashboard/node_modules/
+dashboard/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
