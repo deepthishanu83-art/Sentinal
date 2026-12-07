@@ -1,6 +1,6 @@
 # Project Sentinel
 
-**Project Sentinel** is an AI-powered Autonomous Operations System that monitors a multi-service Dockerized application, detects statistical anomalies, correlates cascading faults using a service dependency graph, performs evidence-grounded root cause analysis (RCA) with **Google Gemini 2.5 Flash**, and executes or escalates safe remediations with human-in-the-loop guardrails.
+**Project Sentinel** is an AI-powered Autonomous Operations System that monitors a multi-service Dockerized application, detects statistical anomalies, correlates cascading faults using a service dependency graph, performs evidence-grounded root cause analysis (RCA) with **Adaptation app**, and executes or escalates safe remediations with human-in-the-loop guardrails.
 
 ---
 

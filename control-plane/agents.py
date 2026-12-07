@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 from typing import Any, Optional
 
+# pyrefly: ignore[missing-import]
 from adaption import Adaption
 from dotenv import load_dotenv
 from google import genai
